@@ -1,0 +1,3 @@
+family,cnn_student_distilled,cnn_student_hard,cnn_teacher,pca_student_distilled_mlp,pca_student_hard_mlp,pca_teacher_mlp
+cnn,0.44666666666666666,0.44583333333333336,0.49416666666666664,,,
+pca_mlp,,,,0.40166666666666667,0.38333333333333336,0.39416666666666667
